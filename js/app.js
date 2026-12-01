@@ -399,6 +399,9 @@ function configurarFormularioLogin() {
     retornoLogin.className = "alert d-none mt-3";
     form.insertAdjacentElement("afterend", retornoLogin);
 
+    const etiquetaPerfil = document.getElementById("perfil-logado");
+    const nomePerfilLogado = document.getElementById("nome-perfil-logado");
+
     function validarUsuario() {
         const valor = campoUsuario.value.trim();
         if (!valor) {
@@ -450,5 +453,9 @@ function configurarFormularioLogin() {
                  Modo habilitado: <em>Consulta ao catálogo, favoritos e pré-inscrição em cursos</em>.`
             );
         }
+
+        // Atualiza a etiqueta de perfil com o nome do perfil escolhido
+        nomePerfilLogado.textContent = perfilValor === "palestrante" ? "Palestrante" : "Aluno";
+        etiquetaPerfil.classList.remove("d-none");
     });
 }
