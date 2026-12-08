@@ -130,17 +130,16 @@ body {
 }
 
 .perfil-logado {
-    position: fixed;
-    top: 12px;
-    left: 12px;
-    z-index: 1100;
-    padding: 7px 12px;
-    border-radius: 999px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.25rem 0.4rem;
+    padding: 0.4rem 1rem;
     background-color: #fff;
     color: var(--azul-escuro);
-    border: 1px solid var(--azul-claro);
-    box-shadow: 0 4px 12px rgba(11, 46, 60, 0.25);
+    border-bottom: 1px solid var(--azul-claro);
     font-size: 0.875rem;
+    overflow-wrap: anywhere;
 }
 
 .perfil-logado strong {
